@@ -224,3 +224,4 @@ __marimo__/
 
 # MLflow
 mlflow.db
+mlartifacts/

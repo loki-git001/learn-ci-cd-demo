@@ -7,7 +7,7 @@ on:
 
   # Scheduled execution
   schedule:
-    - cron: "0 2 * * 5"
+    - cron: "23 3 * * 5"
 
 permissions:
   contents: read
